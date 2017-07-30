@@ -1,5 +1,5 @@
 Basic:
-* General
+* [General](./BasicGeneral)
 * Bar
 * Area
 * Line
