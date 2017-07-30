@@ -1,10 +1,10 @@
 General options for basic charts:
 * [General](#general-options-for-basic-charts)
-* Bar
-* Area
-* Line
-* Scatter
-* Pie
+* [Bar](#bar)
+* [Area](#area)
+* [Line](#line)
+* [Scatter](#scatter)
+* [Pie](#pie)
 
 Stacked:
 * [General](#general-options-for-stacked-charts)
