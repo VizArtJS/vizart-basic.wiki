@@ -103,7 +103,7 @@ Stacked:
         showDots: true
     },
 }
-
+```
 ### Line
 ```
 {
