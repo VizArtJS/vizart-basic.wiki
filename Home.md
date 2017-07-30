@@ -1,5 +1,5 @@
 General options for basic charts:
-* [General](./Basic-Options)
+* [General](#general-options-for-basic-charts)
 * Bar
 * Area
 * Line
@@ -7,7 +7,7 @@ General options for basic charts:
 * Pie
 
 Stacked:
-* [General](./Stacked-Options)
+* [General](#general-options-for-stacked-charts)
 * Stacked Bar
 * Stacked Area
 * Stream
