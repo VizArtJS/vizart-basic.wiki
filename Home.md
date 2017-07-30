@@ -4,6 +4,7 @@ Basic:
 * Area
 * Line
 * Scatter
+* Pie
 
 Stacked:
 * General
@@ -11,3 +12,4 @@ Stacked:
 * Stacked Area
 * Stream
 * Multi-Line
+* Corona
