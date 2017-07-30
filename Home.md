@@ -7,7 +7,7 @@ Basic:
 * Pie
 
 Stacked:
-* General
+* [General](./Stacked-Options)
 * Stacked Bar
 * Stacked Area
 * Stream
