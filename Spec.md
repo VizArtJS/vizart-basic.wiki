@@ -1,4 +1,3 @@
-Options Spec
 
 General options for basic charts:
 * [General](#general-options-for-basic-charts)
