@@ -103,6 +103,23 @@ Stacked:
         showDots: true
     },
 }
+
+### Line
+```
+{
+    chart: {
+        type: 'line',
+    },
+    plots: {
+        curve: 'linear',
+        strokeWidth: 3,
+        nodeRadius: 4,
+        areaOpacity: 1,
+        drawArea: false,
+        showDots: true
+    }
+}
+
 ```
 ## Scatter
 ```
