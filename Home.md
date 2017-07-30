@@ -8,11 +8,11 @@ General options for basic charts:
 
 Stacked:
 * [General](#general-options-for-stacked-charts)
-* Stacked Bar
-* Stacked Area
-* Stream
-* Multi-Line
-* Corona
+* [Stacked Bar](#stacked-bar)
+* [Stacked Area](#stacked-area)
+* [Stream](#stream)
+* [Multi Line](#multi-line)
+* [Corona](#corona)
 
 # General options for basic charts
 ```
