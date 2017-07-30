@@ -81,6 +81,83 @@ Stacked:
     }
 
 ```
+## Bar
+```
+{
+    chart: { type: 'bar_horizontal'}
+}
+```
+
+### Area
+```
+{
+    chart: {
+        type: 'area_horizontal'
+    },
+    plots: {
+        areaOpacity: 1,
+        curve: 'cardinal',
+        strokeWidth: 4,
+        nodeRadius: 4,
+        drawArea: true,
+        showDots: true
+    },
+}
+```
+## Scatter
+```
+{
+    chart: {
+        type: 'scatter',
+    },
+    plots: {
+        blur: false,
+        opacity: 1,
+        bubble: {
+            min: 6,
+            max: 20,
+            default: 8
+        }
+    },
+
+    zAxis: {
+        allowDecimals: false,
+        scale: null,
+        max: 100,
+        min: 0,
+    },
+
+    data: {
+        z: {
+            accessor: null,
+            type:  FieldType.NUMBER,
+            formatter:  null,
+        },
+    }
+}
+```
+## Pie
+```
+{
+    chart: {
+        type: 'pie'
+    },
+    animation: {
+        duration: {
+            slice: 1000,
+        }
+    },
+    plots: {
+        othersTitle: 'Others',
+        isDonut: false,
+        innerRadiusRatio: 0.4
+    },
+    slice: {
+        labelPosition: 'auto',
+        labelMinPercentage: 0.01
+    }
+}
+```
 # General options for stacked charts
 ```
 {
