@@ -1,16 +1,14 @@
-
-General options for basic charts:
-* [General](#general-options-for-basic-charts)
+General
+* [General Options for Basic Charts](#general-options-for-basic-charts)
+* [General Options for Stacked Charts](#general-options-for-stacked-charts)
+Basic charts
 * [Bar](./bar)
 * [Area](./area)
 * [Line](./line)
 * [Row](./row)
-* [Corona](./corona)
 * [Scatter](./scatter)
 * [Pie](./pie)
-
-Stacked:
-* [General](#general-options-for-stacked-charts)
+Stacked charts:
 * [Stacked Bar](./stacked-bar)
 * [Stacked Area](./stacked-area)
 * [Stream](./stream)
