@@ -49,8 +49,6 @@ const DefaultOptions = {
   },
 };
 ```
-## areaOpacity
-Area opacity, 1 by default
 ## curve
 line curves, currently support:
 * 'linear'
@@ -74,9 +72,9 @@ line curves, currently support:
 * 'catmull-rom-open'
 ## strokeWidth
 line width, 4 by default
-## nodeRadius
+## dotRadius
 node radius, only take effect when node is displayed
-## drawArea
-Draw area?
-## drawNode
-Draw node or not
+## showDots
+Draw dots or not
+## highlightNodeColor
+Node highlighted color
