@@ -10,17 +10,6 @@ const options = {
 	chart: {
 		height: 420,
 		margin: { left: 30, right: 30, top: 10, bottom: 30 },
-  plots: {
-    barLabel: {
-      enabled: false,
-      color: 'black',
-    },
-    metricLabel: {
-      enabled: false,
-      color: 'black',
-      offset: 10,
-    },
-  },
 	},
 
 	data: {
@@ -37,4 +26,27 @@ const chart = new Bar('#chart', options);
 chart.render(fakeData);
 ```
 # API
-Options are:
+Default options:
+```javascript
+plots: {
+    barLabel: {
+      enabled: false,
+      color: 'black',
+    },
+    metricLabel: {
+      enabled: false, 
+      color: 'black', 
+      offset: 10,
+    },
+  },
+```
+## barLabel.enabled
+enable the dimension label within bars or not.
+## barLabel.color
+color of bar label
+## metricLabel.enabled
+display metric label on top of bars?
+## metricLabel.color 
+color of metric label
+## metricLabel.offset
+Metric label offset against bar top
