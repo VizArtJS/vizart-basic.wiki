@@ -1,7 +1,7 @@
 
 General options for basic charts:
 * [General](#general-options-for-basic-charts)
-* [Bar](#bar)
+* [Bar](bar)
 * [Area](#area)
 * [Line](#line)
 * [Scatter](#scatter)
@@ -81,12 +81,6 @@ Stacked:
         ]
     }
 
-```
-## Bar
-```
-{
-    chart: { type: 'bar_horizontal'}
-}
 ```
 
 ### Area
