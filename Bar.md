@@ -9,7 +9,18 @@ import 'vizart-basic/dist/vizart-basic.css';
 const options = {
 	chart: {
 		height: 420,
-		margin: { left: 30, right: 30, top: 10, bottom: 30 }
+		margin: { left: 30, right: 30, top: 10, bottom: 30 },
+  plots: {
+    barLabel: {
+      enabled: false,
+      color: 'black',
+    },
+    metricLabel: {
+      enabled: false,
+      color: 'black',
+      offset: 10,
+    },
+  },
 	},
 
 	data: {
@@ -26,3 +37,4 @@ const chart = new Bar('#chart', options);
 chart.render(fakeData);
 ```
 # API
+Options are:
