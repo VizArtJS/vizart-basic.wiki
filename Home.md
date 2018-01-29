@@ -1,8 +1,8 @@
 
 General options for basic charts:
 * [General](#general-options-for-basic-charts)
-* [Bar](bar)
-* [Area](#area)
+* [Bar](./bar)
+* [Area](./area)
 * [Line](#line)
 * [Scatter](#scatter)
 * [Pie](#pie)
