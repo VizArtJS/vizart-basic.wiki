@@ -1,6 +1,7 @@
 General
 * [General Options for Basic Charts](#general-options-for-basic-charts)
 * [General Options for Stacked Charts](#general-options-for-stacked-charts)
+
 Basic charts
 * [Bar](./bar)
 * [Area](./area)
