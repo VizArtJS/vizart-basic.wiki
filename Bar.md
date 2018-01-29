@@ -1,6 +1,6 @@
 [<img alt="Bar" src="https://github.com/vizartjs/vizartjs.github.io/blob/master/img/charts/bar.jpg">](https://vizartjs.github.io/bar.html)
-* [Quick Reference](#quick reference)
-* [API](api)
+* [Quick Reference](#quick-reference)
+* [API](#api)
 # Quick Reference
 ```javascript
 import { Bar } from 'vizart-basic';
