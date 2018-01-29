@@ -4,6 +4,8 @@ General options for basic charts:
 * [Bar](./bar)
 * [Area](./area)
 * [Line](./line)
+* [Row](./row)
+* [Corona](./corona)
 * [Scatter](./scatter)
 * [Pie](./pie)
 
