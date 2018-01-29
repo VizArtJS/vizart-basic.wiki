@@ -83,22 +83,7 @@ Stacked:
 
 ```
 
-### Area
-```
-{
-    chart: {
-        type: 'area_horizontal'
-    },
-    plots: {
-        areaOpacity: 1,
-        curve: 'cardinal',
-        strokeWidth: 4,
-        nodeRadius: 4,
-        drawArea: true,
-        showDots: true
-    },
-}
-```
+
 ### Line
 ```
 {
