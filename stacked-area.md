@@ -90,4 +90,4 @@ Outer stroke width
 ## highlightNodeColor
 Highlights nodes when user hovers a line
 ## opacityArea
-area opacity, will take effect only when isArea is true
+area opacity
