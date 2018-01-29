@@ -8,6 +8,7 @@ Basic charts
 * [Row](./row)
 * [Scatter](./scatter)
 * [Pie](./pie)
+
 Stacked charts:
 * [Stacked Bar](./stacked-bar)
 * [Stacked Area](./stacked-area)
