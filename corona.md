@@ -2,8 +2,8 @@
 [<img alt="Corona" src="https://github.com/vizartjs/vizartjs.github.io/blob/master/img/charts/corona.jpg">](https://vizartjs.github.io/corona.html)
 
 [<img alt="Corona" src="https://github.com/vizartjs/vizartjs.github.io/blob/master/img/corona/corona-1.png"  width="200">](https://vizartjs.github.io/corona.html)
-[<img alt="Corona" src="https://github.com/vizartjs/vizartjs.github.io/blob/master/img/corona/corona-2.png"  width="300">](https://vizartjs.github.io/corona.html)
-[<img alt="Corona" src="https://github.com/vizartjs/vizartjs.github.io/blob/master/img/corona/corona-3.png"  width="300">](https://vizartjs.github.io/corona.html)
+[<img alt="Corona" src="https://github.com/vizartjs/vizartjs.github.io/blob/master/img/corona/corona-2.png"  width="240">](https://vizartjs.github.io/corona.html)
+[<img alt="Corona" src="https://github.com/vizartjs/vizartjs.github.io/blob/master/img/corona/corona-3.png"  width="240">](https://vizartjs.github.io/corona.html)
 [<img alt="Corona" src="https://github.com/vizartjs/vizartjs.github.io/blob/master/img/corona/corona-4.png"  width="200">](https://vizartjs.github.io/corona.html)
 [<img alt="Corona" src="https://github.com/vizartjs/vizartjs.github.io/blob/master/img/corona/corona-5.png"  width="200">](https://vizartjs.github.io/corona.html)
 [<img alt="Corona" src="https://github.com/vizartjs/vizartjs.github.io/blob/master/img/corona/corona-6.png"  width="200">](https://vizartjs.github.io/corona.html)
