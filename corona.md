@@ -7,7 +7,7 @@
 [<img alt="Corona" src="https://github.com/vizartjs/vizartjs.github.io/blob/master/img/corona/corona-4.png"  width="200">](https://vizartjs.github.io/corona.html)
 [<img alt="Corona" src="https://github.com/vizartjs/vizartjs.github.io/blob/master/img/corona/corona-5.png"  width="200">](https://vizartjs.github.io/corona.html)
 [<img alt="Corona" src="https://github.com/vizartjs/vizartjs.github.io/blob/master/img/corona/corona-6.png"  width="200">](https://vizartjs.github.io/corona.html)
-[<img alt="Corona" src="https://github.com/vizartjs/vizartjs.github.io/blob/master/img/corona/corona-7.png"  width="200">](https://vizartjs.github.io/corona.html)
+[<img alt="Corona" src="https://github.com/vizartjs/vizartjs.github.io/blob/master/img/corona/corona-7.png"  width="220">](https://vizartjs.github.io/corona.html)
 
 * [Quick Reference](#quick-reference)
 * [API](#api)
