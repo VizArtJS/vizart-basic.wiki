@@ -1,6 +1,7 @@
 # Corona is Fun!
 [<img alt="Corona" src="https://github.com/vizartjs/vizartjs.github.io/blob/master/img/charts/corona.jpg">](https://vizartjs.github.io/corona.html)
-[<img alt="Corona" src="https://github.com/vizartjs/vizartjs.github.io/blob/master/img/corona/corona-1.png" style="width=100px">]
+
+[<img alt="Corona" src="https://github.com/vizartjs/vizartjs.github.io/blob/master/img/corona/corona-1.png">]()
 
 * [Quick Reference](#quick-reference)
 * [API](#api)
