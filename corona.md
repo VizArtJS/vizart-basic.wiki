@@ -1,12 +1,12 @@
 # Corona is Fun!
 [<img alt="Corona" src="https://github.com/vizartjs/vizartjs.github.io/blob/master/img/charts/corona.jpg">](https://vizartjs.github.io/corona.html)
-[<img alt="Corona" src="https://github.com/vizartjs/vizartjs.github.io/blob/master/img/corona/corona-1.jpg">]
-[<img alt="Corona" src="https://github.com/vizartjs/vizartjs.github.io/blob/master/img/corona/corona-2.jpg">]
-[<img alt="Corona" src="https://github.com/vizartjs/vizartjs.github.io/blob/master/img/corona/corona-3.jpg">]
-[<img alt="Corona" src="https://github.com/vizartjs/vizartjs.github.io/blob/master/img/corona/corona-4.jpg">]
-[<img alt="Corona" src="https://github.com/vizartjs/vizartjs.github.io/blob/master/img/corona/corona-5.jpg">]
-[<img alt="Corona" src="https://github.com/vizartjs/vizartjs.github.io/blob/master/img/corona/corona-6.jpg">]
-[<img alt="Corona" src="https://github.com/vizartjs/vizartjs.github.io/blob/master/img/corona/corona-7.jpg">]
+[<img alt="Corona" src="https://github.com/vizartjs/vizartjs.github.io/blob/master/img/corona/corona-1.png">]
+[<img alt="Corona" src="https://github.com/vizartjs/vizartjs.github.io/blob/master/img/corona/corona-2.png">]
+[<img alt="Corona" src="https://github.com/vizartjs/vizartjs.github.io/blob/master/img/corona/corona-3.png">]
+[<img alt="Corona" src="https://github.com/vizartjs/vizartjs.github.io/blob/master/img/corona/corona-4.png">]
+[<img alt="Corona" src="https://github.com/vizartjs/vizartjs.github.io/blob/master/img/corona/corona-5.png">]
+[<img alt="Corona" src="https://github.com/vizartjs/vizartjs.github.io/blob/master/img/corona/corona-6.png">]
+[<img alt="Corona" src="https://github.com/vizartjs/vizartjs.github.io/blob/master/img/corona/corona-7.png">]
 * [Quick Reference](#quick-reference)
 * [API](#api)
 # Quick Reference
