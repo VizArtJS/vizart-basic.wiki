@@ -37,16 +37,16 @@ color
 ```
 # New API
 ## stackedArea
-* stackedArea#group()
-* stackedArea#stack()
-* stackedArea#expand()
+* ```group()``` transit to group layout
+* ```stack()``` transit to stack layout
+* ```expand()``` transit to expand layout
 
 ## stream
-* stream#wiggle()
-* stream#silhouette()
-* stream##divergent()
+* ```wiggle()``` transit to wiggle layout
+* ```silhouette()``` transit to silhouette layout
+* ```divergent()``` transit to divergent layout
 
 ## stackedBar
-* stackedBar#group()
-* stackedBar#stack()
-* stackedBar#expand()
+* ```group()``` transit to group layout
+* ```stack()``` transit to stack layout
+* ```expand()``` transit to expand layout
