@@ -4,7 +4,7 @@
 * [API](#api)
 # Quick Reference
 ```javascript
-import { Stream } from 'vizart-basic';
+import { stream } from 'vizart-basic';
 import 'vizart-basic/dist/vizart-basic.css';
 
 const options = {
@@ -20,16 +20,23 @@ const options = {
 	}
 };
 
-const _data = [
+const data = [
 	{ age: 19, income: 9, dep: 'science' }
 ]
 
-const _chart = new Stream('#chart', options);
-_chart.render(_data);
+const chart = stream('#chart', options);
+chart.render(data);
 ```
 
 # API
-Default options:
+## Method
+### wiggle() 
+transit to wiggle layout
+### silhouette() 
+transit to silhouette layout
+### divergent() 
+transit to divergent layout
+## Default options:
 ```javascript
 const DefaultOptions = {
   chart: {
