@@ -35,7 +35,14 @@ const _chart = stackedArea('#chart', options);
 _chart.render(_data);
 ```
 # API
-Default options:
+## Method
+### group()
+switch to group layout
+### expand()
+switch to 100% percent expand layout
+### stack()
+switch to stacked layout
+## Default options:
 ```javascript
 const StackedOptions = {
   chart: {
