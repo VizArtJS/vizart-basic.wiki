@@ -1,8 +1,7 @@
 # API changes
-v2 internally deprecates ES6 class inheritance and adopts object composition
-Do a global search and replace will seamlessly upgrade to v2.
-
-all chart names are in camelCase, no ```new``` operator is needed anymore.
+v2 internally deprecates ES6 class inheritance and adopts object composition.
+<br/>
+Do a global search and replace will seamlessly upgrade to v2. all chart names are in camelCase, no ```new``` operator is needed anymore.
 ```
 // v1
 import { Bar } from 'vizart-basic';
