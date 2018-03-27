@@ -14,9 +14,11 @@ const chart = bar(domId, options);
 ```
 all changes are:
 | v1        | v2           |
-| ------------- |-------------|
+| ------------- | ------------- |
 | Bar      | bar |
 | Area      | area      | 
 | Line | line      |
-| Line | line      |
-| Line | line      |
+| Pie | pie      |
+| Row | row      |
+| Scatter | scatter      |
+| Stream | stream      |
