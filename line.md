@@ -3,7 +3,7 @@
 * [API](#api)
 # Quick Reference
 ```javascript
-import { Line } from 'vizart-basic';
+import { line } from 'vizart-basic';
 import 'vizart-basic/dist/vizart-basic.css';
 
 const options = {
@@ -22,7 +22,7 @@ const fakeData = [
 	{ age: 19, income: 9 }
 ]
 
-const _chart = new Line('#chart', options);
+const _chart = line('#chart', options);
 _chart.render(fakeData);
 			
 ```
