@@ -12,6 +12,7 @@ const chart = new Bar(domId, options);
 import { bar } from 'vizart-basic';
 const chart = bar(domId, options);
 ```
+chart names:
 
 | v1        | v2           |
 | ------------- | ------------- |
@@ -20,9 +21,24 @@ const chart = bar(domId, options);
 | Line | line      |
 | Pie | pie      |
 | Row | row      |
-| Scatter | scatter      |
-| Stream | stream      |
-| Corona | corona      |
+| Scatter | scatter|
+| Stream | stream  |
+| Corona | corona  |
 | StackedBar | stackedBar      |
 | StackedArea | stackedArea      |
 | MultiLine | multiLine      |
+s# New API
+## stackedArea
+stackedArea#group()
+stackedArea#stack()
+stackedArea#expand()
+
+## stream
+stream#wiggle()
+stream#silhouette()
+stream##divergent()
+
+## stackedBar
+stackedBar#group()
+stackedBar#stack()
+stackedBar#expand()
