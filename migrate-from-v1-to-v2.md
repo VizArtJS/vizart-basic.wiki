@@ -37,16 +37,16 @@ color
 ```
 # New API
 ## stackedArea
-stackedArea#group()
-stackedArea#stack()
-stackedArea#expand()
+* stackedArea#group()
+* stackedArea#stack()
+* stackedArea#expand()
 
 ## stream
-stream#wiggle()
-stream#silhouette()
-stream##divergent()
+* stream#wiggle()
+* stream#silhouette()
+* stream##divergent()
 
 ## stackedBar
-stackedBar#group()
-stackedBar#stack()
-stackedBar#expand()
+* stackedBar#group()
+* stackedBar#stack()
+* stackedBar#expand()
