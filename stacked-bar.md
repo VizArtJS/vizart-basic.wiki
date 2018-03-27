@@ -3,7 +3,7 @@
 * [API](#api)
 # Quick Reference
 ```javascript
-import { StackedBar } from 'vizart-basic';
+import { stackedBar } from 'vizart-basic';
 import 'vizart-basic/dist/vizart-basic.css';
 
 const options = {
@@ -23,11 +23,19 @@ const _data = [
 	{ age: 19, income: 9, dep: 'science' }
 ]
 
-const _chart = new StackedBar('#chart', options);
-_chart.render(_data);
+const chart = stackedBar('#chart', options);
+chart.render(_data);
 ```
 # API
-Default options:
+## Method
+### group()
+switch to group layout
+### expand()
+switch to 100% percent expand layout
+### stack()
+switch to stacked layout
+
+## Default options:
 ```javascript
   animation: {
     duration: {
