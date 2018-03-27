@@ -27,7 +27,14 @@ chart names:
 | StackedBar | stackedBar      |
 | StackedArea | stackedArea      |
 | MultiLine | multiLine      |
-s# New API
+# New API
+### API Changes
+```
+//v1
+transitionColor
+//v2
+color
+```
 ## stackedArea
 stackedArea#group()
 stackedArea#stack()
