@@ -12,7 +12,7 @@ const chart = new Bar(domId, options);
 import { bar } from 'vizart-basic';
 const chart = bar(domId, options);
 ```
-all changes are:
+
 | v1        | v2           |
 | ------------- | ------------- |
 | Bar      | bar |
