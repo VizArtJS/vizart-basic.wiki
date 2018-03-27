@@ -4,7 +4,7 @@
 * [API](#api)
 # Quick Reference
 ```javascript
-import { StackedArea } from 'vizart-basic';
+import { stackedArea } from 'vizart-basic';
 import 'vizart-basic/dist/vizart-basic.css';
 
 const options = {
@@ -31,7 +31,7 @@ const _data = [
 	{ age: 19, income: 9, dep: 'science' }
 ]
 
-const _chart = new StackedArea('#chart', options);
+const _chart = stackedArea('#chart', options);
 _chart.render(_data);
 ```
 # API
