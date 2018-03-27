@@ -3,7 +3,7 @@
 * [API](#api)
 # Quick Reference
 ```javascript
-import { MultiLine } from 'vizart-basic';
+import { multiLine } from 'vizart-basic';
 import 'vizart-basic/dist/vizart-basic.css';
 
 const options = {
@@ -26,12 +26,12 @@ const options = {
 	}
 };
 
-const _data = [
+const data = [
 	{ age: 19, income: 9, dep: 'science' }
 ]
 
-const _chart = new MultiLine('#chart', options);
-_chart.render(_data);
+const chart = multiLine('#chart', options);
+chart.render(data);
 ```
 # API
 Default Options:
