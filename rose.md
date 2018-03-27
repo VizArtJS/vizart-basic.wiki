@@ -3,7 +3,7 @@
 * [API](#api)
 # Quick Reference
 ```javascript
-import { Rose } from 'vizart-basic';
+import { rose } from 'vizart-basic';
 import 'vizart-basic/dist/vizart-basic.css';
 
 const options = {
@@ -17,7 +17,7 @@ const options = {
 	},
 };
 
-const chart = new Rose('#chart', options);
+const chart = rose('#chart', options);
 d3.csv('./data/movies.csv', function(err, res){
    chart.render(res);
 });
