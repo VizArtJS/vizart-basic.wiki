@@ -22,3 +22,7 @@ const chart = bar(domId, options);
 | Row | row      |
 | Scatter | scatter      |
 | Stream | stream      |
+| Corona | corona      |
+| StackedBar | stackedBar      |
+| StackedArea | stackedArea      |
+| MultiLine | multiLine      |
