@@ -12,7 +12,7 @@
 * [API](#api)
 # Quick Reference
 ```javascript
-import { Corona } from 'vizart-basic';
+import { corona } from 'vizart-basic';
 import 'vizart-basic/dist/vizart-basic.css';
 
 const options = {
@@ -49,13 +49,13 @@ const options = {
 	}
 };
 
-const _data = [
+const data = [
 	{ age: 19, income: 9, dep: 'science' }
 ]
 
-const _chart = new Corona('#chart', options);
-_chart.render(_data);
-			
+const chart = corona('#chart', options);
+chart.render(_data);
+		
 ```
 # API
 Default options:
