@@ -4,7 +4,7 @@
 * [API](#api)
 # Quick Reference
 ```javascript
-import { Scatter } from 'vizart-basic';
+import { scatter } from 'vizart-basic';
 import 'vizart-basic/dist/vizart-basic.css';
 
 const options = {
@@ -24,8 +24,8 @@ const fakeData = [
 	{ age: 19, income: 9, companyYears:5 }
 ]
 
-const _chart = new Scatter('#chart', options);
-_chart.render(fakeData);
+const chart = scatter('#chart', options);
+chart.render(fakeData);
 			
 ```
 # API
